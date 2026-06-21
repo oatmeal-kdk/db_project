@@ -1,12 +1,43 @@
 # final_pr
 
-## Development mode
+## MariaDB setup
 
-Run the backend and frontend separately.
+Create the database and user before running the application.
+
+```sql
+CREATE DATABASE tournament_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'tournament_user'@'localhost' IDENTIFIED BY '1234';
+GRANT ALL PRIVILEGES ON tournament_db.* TO 'tournament_user'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+The application uses MariaDB by default:
+
+- Host: `localhost`
+- Port: `3306`
+- Database: `tournament_db`
+- Username: `tournament_user`
+- Password: `1234`
+
+## Backend
+
+Default execution:
 
 ```bash
 ./gradlew bootRun
 ```
+
+Run with dummy development data:
+
+```bash
+./gradlew bootRun --args="--spring.profiles.active=dev"
+```
+
+The `dev` profile only enables development helper behavior and dummy data. The database remains MariaDB.
+
+## Frontend
+
+Run the backend and frontend separately.
 
 ```bash
 cd frontend
