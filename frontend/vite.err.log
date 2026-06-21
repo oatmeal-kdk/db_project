@@ -1,0 +1,18 @@
+[1m[33m[@vue/compiler-sfc][0m[33m `v-model` cannot update a `const` reactive binding `form`. The compiler has transformed it to `let` to make the update work.[0m
+
+[2mAM 2:45:21[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/register[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2mAM 2:45:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/register[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2mAM 4:15:13[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/tournaments[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)
+[2mAM 4:15:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/tournaments[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at afterConnectMultiple (node:net:1723:7)

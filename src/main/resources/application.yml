@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: final_pr
+
+  # Enable development dummy data with one of the following:
+  # - IntelliJ Run Configuration > Active profiles: dev
+  # - Command line: --spring.profiles.active=dev
+
+  datasource:
+    url: jdbc:h2:file:./data/tournament_db;MODE=MariaDB;DATABASE_TO_LOWER=TRUE;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+app:
+  jwt:
+    secret: final-pr-local-dev-secret-final-pr-local-dev-secret
+    expiration-millis: 86400000
+  security:
+    dev-header-fallback: false
+
+logging:
+  level:
+    org.hibernate.SQL: debug

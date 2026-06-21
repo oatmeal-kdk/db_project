@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="MOBA arena background">
+  <defs>
+    <radialGradient id="centerGlow" cx="50%" cy="52%" r="46%">
+      <stop offset="0" stop-color="#f8d77a" stop-opacity=".46"/>
+      <stop offset=".42" stop-color="#1e8c6e" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#071b20" stop-opacity=".92"/>
+    </radialGradient>
+    <linearGradient id="river" x1="8%" x2="92%" y1="92%" y2="8%">
+      <stop offset="0" stop-color="#0fb4d7" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#8ee8ff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#4e7cff" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="laneBlue" x1="0" x2="1">
+      <stop offset="0" stop-color="#4bd1ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#c7f5ff" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="laneRed" x1="1" x2="0">
+      <stop offset="0" stop-color="#ff746b" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#ffd0a3" stop-opacity=".12"/>
+    </linearGradient>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="820" fill="#071b20"/>
+  <rect width="1200" height="820" fill="url(#centerGlow)"/>
+
+  <path d="M-80 790 C170 620 320 580 510 415 C720 230 830 190 1280 34" fill="none" stroke="url(#river)" stroke-width="92" stroke-linecap="round"/>
+  <path d="M72 720 C256 594 404 526 540 410 C702 270 866 176 1126 78" fill="none" stroke="#d8fff4" stroke-opacity=".2" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M90 710 L1085 82" stroke="url(#laneBlue)" stroke-width="16" stroke-linecap="round" opacity=".54"/>
+  <path d="M102 112 C292 188 426 276 600 410 C776 546 904 642 1092 718" stroke="url(#laneRed)" stroke-width="14" fill="none" stroke-linecap="round" opacity=".5"/>
+  <path d="M104 408 L1090 408" stroke="#f7df9d" stroke-width="10" stroke-linecap="round" opacity=".34"/>
+
+  <g opacity=".9">
+    <circle cx="130" cy="692" r="62" fill="#1f8fff" opacity=".14" filter="url(#softBlur)"/>
+    <circle cx="130" cy="692" r="30" fill="#80e9ff" opacity=".72"/>
+    <circle cx="1070" cy="112" r="72" fill="#ff4f56" opacity=".14" filter="url(#softBlur)"/>
+    <circle cx="1070" cy="112" r="33" fill="#ff947f" opacity=".72"/>
+  </g>
+
+  <g fill="#f9d978" opacity=".24">
+    <circle cx="322" cy="556" r="7"/>
+    <circle cx="430" cy="498" r="5"/>
+    <circle cx="594" cy="408" r="8"/>
+    <circle cx="762" cy="318" r="5"/>
+    <circle cx="878" cy="248" r="7"/>
+  </g>
+
+  <g opacity=".2" stroke="#c6f6e7" stroke-width="2">
+    <path d="M214 152 h120 v76 h-120z" fill="none"/>
+    <path d="M860 584 h130 v82 h-130z" fill="none"/>
+    <path d="M520 300 h150 v95 h-150z" fill="none"/>
+  </g>
+</svg>

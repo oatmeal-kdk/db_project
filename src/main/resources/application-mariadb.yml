@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://127.0.0.1:3307/tournament_db?serverTimezone=Asia/Seoul&characterEncoding=UTF-8&sslMode=DISABLED
+    username: tournament_user
+    password: 1234
+    driver-class-name: org.mariadb.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
